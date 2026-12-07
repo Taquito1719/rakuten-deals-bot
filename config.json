@@ -1,0 +1,19 @@
+{
+  "_説明": "ボットの設定。値を変えるだけで挙動を調整できます。",
+  "site_url": "https://taquito1719.github.io/rakuten-deals-bot/",
+  "genres": [
+    {"id": "0", "name": "総合"},
+    {"id": "562637", "name": "家電"},
+    {"id": "100026", "name": "パソコン・周辺機器"},
+    {"id": "215783", "name": "日用品雑貨"},
+    {"id": "100227", "name": "食品"}
+  ],
+  "posts_per_run": 1,
+  "min_drop_pct": 10,
+  "min_point_rate": 5,
+  "cooldown_days": 7,
+  "history_days": 30,
+  "page_items": 30,
+  "include_link_in_post": false,
+  "hashtags": ["#楽天", "#お買い得"]
+}
